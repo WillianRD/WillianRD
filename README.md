@@ -1,62 +1,65 @@
-# Olá, eu sou o Will 👋
+<h1 align="center">Olá, eu sou o Will! 👋</h1>
 
-**Desenvolvedor Back-end / Full-stack** · Python, Flask e AWS · São Bernardo do Campo, SP
+<p align="center">
+  <b>Software Engineering Student · Back-end Developer</b><br/>
+  Apaixonado por construir sistemas reais com Python, Java e tecnologias cloud ☁️
+</p>
 
-Desenvolvo sistemas web que rodam em produção, do banco de dados ao deploy. Hoje trabalho no **UnionPost**, plataforma de eventos, sorteios e CRM, e nos sistemas internos da **UnionBoard**, empresa de painéis interativos. Formado em Análise e Desenvolvimento de Sistemas, curso Engenharia de Software.
+---
 
-[Portfólio](https://will-portifolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/willian-rodrigues-dos-santos-473a2a220) · [E-mail](mailto:williantech.dev@gmail.com)
+## 🚀 Sobre mim
 
-## Projetos em destaque
+🎓 Estudante de Engenharia de Software
+💻 Desenvolvedor Back-end focado em Python, Flask & REST APIs
+🗄️ Experiência com PostgreSQL, AWS e Docker
+🌱 Atualmente aprofundando conhecimentos em Java e Spring Boot
+🇧🇷 Baseado em São Bernardo do Campo, SP
 
-### [UnionPost](https://unionpost.com.br)
+---
 
-Plataforma web para eventos ao vivo, usada para captar contatos, fazer sorteios e acompanhar leads.
+## 🛠️ Tecnologias & Ferramentas
 
-- Mural de participantes atualizado em tempo real com WebSockets
-- Sorteios integrados ao WhatsApp, com histórico e gestão de participantes
-- CRM de leads, permissões por perfil e log de auditoria
-- Deploy em AWS EC2 com Nginx e Gunicorn
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-`Python` `Flask` `SocketIO` `AWS EC2` `Nginx`
+---
 
-### Central de Operações · UnionBoard
+## 📌 Projetos em Destaque
 
-Sistema interno da UnionBoard, com front-end e back-end próprios, para uma operação que reúne três empresas.
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| MeuPortifolio | Portfólio pessoal com projetos e experiências | Astro |
+| UnionPost | Aplicação web desenvolvida ativamente | JavaScript |
+| SpringBoot | Projetos e anotações sobre Spring Boot | Java |
+| Maratona-Java | Jornada de aprendizado em Java do zero ao avançado | Java |
 
-`MySQL` `AWS EC2`
+---
 
-### Contagem de estoque · UnionBoard
+## 📊 Estatísticas
 
-Sistema de contagem por código de barras, criado para substituir a contagem manual.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=WillianRD&show_icons=true&theme=dark&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WillianRD&layout=compact&theme=dark&hide_border=true" height="150" />
+</p>
 
-- Leitura pela câmera do celular ou por leitor USB
-- Estoque atualizado a cada leitura, com bloqueio de número de série repetido
-- Relatório de divergência entre o contado e o cadastrado
+---
 
-`Python` `Flask` `SQLite`
+## 📬 Contato
 
-## Tecnologias
-
-**Back-end**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**Front-end**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Infra**
-
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-232F3E?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## Estudando agora
-
-Java e Spring Boot. Os exercícios e anotações ficam em [Maratona-Java](https://github.com/WillianRD/Maratona-Java) e [SpringBoot](https://github.com/WillianRD/SpringBoot).
+<p align="left">
+  <a href="https://will-portifolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/willian-rodrigues-dos-santos-473a2a220" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
